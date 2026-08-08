@@ -8,6 +8,7 @@ import { io } from 'socket.io-client'
 import './App.css'
 
 const serverAddress =
+  import.meta.env.VITE_SERVER_URL ||
   `http://${window.location.hostname}:3001`
 
 const socket =
